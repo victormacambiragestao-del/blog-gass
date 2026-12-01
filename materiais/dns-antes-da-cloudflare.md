@@ -29,6 +29,16 @@ Não há registro `AAAA` no domínio principal nem no `www`, como o Lovable exig
 - Os registros do site passam a ser o `CNAME` que o Lovable fornecer no modo proxy, com a nuvem laranja.
 - Pode haver registros que esta leitura não encontra, como um TXT de verificação do Lovable. Confira a lista completa no painel da Hostinger antes de trocar os servidores de nome.
 
+## Registros de verificação (não apagar)
+
+Adicionados na Cloudflare em 30/11/2026. Se forem apagados, o site perde a verificação.
+
+| Nome | Tipo | Valor | Serviço |
+|---|---|---|---|
+| victormacambira.com.br | TXT | google-site-verification=looM_ZGFNnpIBw7f4_s2JhK11TJvsKTX9qGzEffsiXw | Google Search Console (conta victor.macambira@gass.company) |
+| 7f3e55947164e065515da78269e867ab | CNAME | verify.bing.com (DNS only) | Bing Webmaster Tools (entrada pelo Gmail) |
+| _cf-custom-hostname.www | TXT | 9b56b083-30a7-4454-a1c6-2f04a84d5bcf | Lovable, modo proxy do www |
+
 ## Como desfazer
 
 Na Hostinger, volte os servidores de nome para `ns1.dns-parking.com` e `ns2.dns-parking.com`. A volta pode levar algumas horas para chegar a todos os visitantes.
